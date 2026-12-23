@@ -209,6 +209,7 @@ public class Gen3Constants {
             Abilities.overcoat, Abilities.poisonTouch, Abilities.regenerator, Abilities.bigPecks, Abilities.sandRush,
             Abilities.wonderSkin, Abilities.analytic, Abilities.illusion, Abilities.imposter, Abilities.infiltrator,
             Abilities.mummy, Abilities.moxie, Abilities.justified, Abilities.rattled, Abilities.magicBounce,
+            // NATDEX 2: sap sipper added
             Abilities.sapSipper, Abilities.prankster, Abilities.sandForce, Abilities.ironBarbs, Abilities.zenMode,
             Abilities.victoryStar, Abilities.turboblaze, Abilities.teravolt, Abilities.aromaVeil, Abilities.flowerVeil,
             Abilities.cheekPouch, Abilities.protean, Abilities.furCoat, Abilities.magician, Abilities.bulletproof,
@@ -241,7 +242,8 @@ public class Gen3Constants {
             Abilities.embodyAspectHearthflameMask, Abilities.embodyAspectWellspringMask, Abilities.embodyAspectCornerstoneMask,
             Abilities.toxicChain, Abilities.supersweetSyrup, Abilities.teraShift, Abilities.teraShell, Abilities.teraformZero,
             Abilities.poisonPuppeteer, Abilities.piercingDrill, Abilities.dragonize, Abilities.eelevate, Abilities.unknown315,
-            Abilities.megaSol, Abilities.fireMane, Abilities.unknown318, Abilities.spicySpray, Abilities.auraGuard);
+            Abilities.megaSol, Abilities.fireMane, Abilities.unknown318, Abilities.spicySpray, Abilities.auraGuard,
+            Abilities.specialOrder);
 
     public static final Map<Integer,String> formeSuffixes = setupFormeSuffixes();
 
@@ -270,7 +272,7 @@ public class Gen3Constants {
             blazeKickEffect = 200, poisonFangEffect = 202, damageUserSpAtkMinusTwoEffect = 204,
             noDamageAtkAndDefMinusOneEffect = 205, noDamageDefAndSpDefPlusOneEffect = 206,
             noDamageAtkAndDefPlusOneEffect = 208, poisonTailEffect = 209, noDamageSpAtkAndSpDefPlusOneEffect = 211,
-            noDamageAtkAndSpePlusOneEffect = 212;
+            noDamageAtkAndSpePlusOneEffect = 212, howlEffect = 215;
 
     public static final List<Integer> soundMoves = Arrays.asList(Moves.growl, Moves.roar, Moves.sing, Moves.supersonic,
             Moves.screech, Moves.snore, Moves.uproar, Moves.metalSound, Moves.grassWhistle, Moves.hyperVoice,

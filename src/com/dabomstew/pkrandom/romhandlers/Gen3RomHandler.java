@@ -942,6 +942,7 @@ public class Gen3RomHandler extends AbstractGBRomHandler {
             case Gen3Constants.noDamageAtkAndDefPlusOneEffect:
             case Gen3Constants.noDamageSpAtkAndSpDefPlusOneEffect:
             case Gen3Constants.noDamageAtkAndSpePlusOneEffect:
+            case Gen3Constants.howlEffect:
                 if (move.target == 16) {
                     move.statChangeMoveType = StatChangeMoveType.NO_DAMAGE_USER;
                 } else {
@@ -974,6 +975,7 @@ public class Gen3RomHandler extends AbstractGBRomHandler {
         switch (move.effectIndex) {
             case Gen3Constants.noDamageAtkPlusOneEffect:
             case Gen3Constants.damageUserAtkPlusOneEffect:
+            case Gen3Constants.howlEffect:
                 move.statChanges[0].type = StatChangeType.ATTACK;
                 move.statChanges[0].stages = 1;
                 break;

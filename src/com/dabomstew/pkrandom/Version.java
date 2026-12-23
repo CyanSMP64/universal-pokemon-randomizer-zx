@@ -28,8 +28,8 @@ import java.util.HashMap;
 import java.util.Map;
 
 public class Version {
-    public static final int VERSION = 909; // Increment by 1 for new version. Updated for 4.6.0.
-    public static final String VERSION_STRING = "4.6.1-END122";
+    public static final int VERSION = 910; // Increment by 1 for new version. Updated for 4.6.0.
+    public static final String VERSION_STRING = "4.6.1-END123";
 
     public static final Map<Integer,String> oldVersions = setupVersionsMap();
 
@@ -72,6 +72,7 @@ public class Version {
         map.put(906, "4.6.0-END120");
         map.put(907, "4.6.1-END120");
         map.put(908, "4.6.1-END121");
+        map.put(909, "4.6.1-END122");
 
         // Latest version - when version is updated, add the old version as an explicit put
         map.put(VERSION, VERSION_STRING);
